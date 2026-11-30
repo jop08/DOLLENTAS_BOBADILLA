@@ -2625,6 +2625,14 @@ select.search-input option:disabled,
     will-change: transform;
 }
 
+.login-page {
+    background: linear-gradient(135deg, var(--primary-100) 0%, var(--primary-200) 55%, #c3baf1 100%);
+}
+
+.login-page .auth-background {
+    background-image: linear-gradient(135deg, var(--primary-100) 0%, var(--primary-200) 55%, #c3baf1 100%);
+}
+
 .auth-card {
     position: relative;
     z-index: 1;
